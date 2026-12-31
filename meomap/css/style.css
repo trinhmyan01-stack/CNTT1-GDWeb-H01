@@ -52,7 +52,7 @@ h1 {
 .container {
   width: 90%;
   max-width: 1140px;
-  margin: 0;
+  align-items: center;
   /* HOAN_THIEN */
 }
 
@@ -76,13 +76,16 @@ h1 {
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 700;
-  top: 
+  
   /* HOAN_THIEN */
 }
 
 .site-header {
   background-color: #ffffff;
   border-bottom: 1px solid #99f6e4;
+  position:sticky;
+  top: 0;
+  z-index:20;
   /* HOAN_THIEN */
 }
 
@@ -97,7 +100,7 @@ h1 {
 
 .main-nav ul {
   gap: 1.5rem
-  
+
   /* HOAN_THIEN */
 }
 
